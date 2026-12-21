@@ -1,0 +1,25 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "Ana García",
+      "email": "admin@ops.com",
+      "password": "admin123",
+      "role": "admin"
+    }
+  ],
+  "records": [
+    { "id": 1, "name": "Servidor principal", "owner": "Ana García", "status": "active", "priority": "high", "category": "Infraestructura", "amount": 1200, "updatedAt": "2026-05-10T10:00:00.000Z" },
+    { "id": 2, "name": "Backup diario", "owner": "Luis Pérez", "status": "active", "priority": "medium", "category": "Operaciones", "amount": 300, "updatedAt": "2026-05-11T08:30:00.000Z" },
+    { "id": 3, "name": "Licencias ERP", "owner": "María López", "status": "pending", "priority": "high", "category": "Software", "amount": 5400, "updatedAt": "2026-05-09T14:15:00.000Z" },
+    { "id": 4, "name": "Soporte VPN", "owner": "Carlos Ruiz", "status": "inactive", "priority": "low", "category": "Redes", "amount": 150, "updatedAt": "2026-05-08T09:00:00.000Z" },
+    { "id": 5, "name": "Monitoreo APM", "owner": "Ana García", "status": "active", "priority": "high", "category": "Observabilidad", "amount": 890, "updatedAt": "2026-05-12T07:45:00.000Z" },
+    { "id": 6, "name": "Correo corporativo", "owner": "Sofía Díaz", "status": "active", "priority": "medium", "category": "Comunicaciones", "amount": 450, "updatedAt": "2026-05-07T16:20:00.000Z" },
+    { "id": 7, "name": "Firewall perimetral", "owner": "Luis Pérez", "status": "pending", "priority": "high", "category": "Seguridad", "amount": 2300, "updatedAt": "2026-05-13T11:10:00.000Z" },
+    { "id": 8, "name": "Gestión de activos", "owner": "María López", "status": "active", "priority": "low", "category": "Operaciones", "amount": 120, "updatedAt": "2026-05-06T13:00:00.000Z" },
+    { "id": 9, "name": "Cluster Kubernetes", "owner": "Carlos Ruiz", "status": "active", "priority": "high", "category": "Infraestructura", "amount": 3200, "updatedAt": "2026-05-14T06:50:00.000Z" },
+    { "id": 10, "name": "Auditoría accesos", "owner": "Sofía Díaz", "status": "pending", "priority": "medium", "category": "Seguridad", "amount": 600, "updatedAt": "2026-05-05T12:30:00.000Z" },
+    { "id": 11, "name": "Base de datos analítica", "owner": "Ana García", "status": "active", "priority": "high", "category": "Datos", "amount": 4100, "updatedAt": "2026-05-15T09:25:00.000Z" },
+    { "id": 12, "name": "Mesa de ayuda", "owner": "Luis Pérez", "status": "inactive", "priority": "low", "category": "Soporte", "amount": 200, "updatedAt": "2026-05-04T10:40:00.000Z" }
+  ]
+}
